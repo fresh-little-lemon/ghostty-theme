@@ -1,0 +1,6 @@
+command = direct:/usr/bin/zsh --login
+shell-integration = zsh
+theme = dark:claudeish-dark,light:cursor-light
+
+# Make Ctrl+Backspace send Meta-Backspace (ESC DEL), which zsh treats as backward-kill-word.
+keybind = ctrl+backspace=text:\x1b\x7f
